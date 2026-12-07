@@ -19,8 +19,8 @@ const client = new Client({
 // 2️⃣ Setup Shoukaku
 const nodes = [
     {
-        name: "lavalink.jirayu.net",
-        url: "lavalink.jirayu.net:13592",
+        name: "Node name",
+        url: "lavalink_url:port_no",
         auth: process.env.LAVALINK_PASSWORD
     }
 ];
